@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" role="img" aria-labelledby="title desc">
+  <title id="title">CCG Assist AI product workflow</title>
+  <desc id="desc">A field specification panel flowing into generated clinical guidance with review controls.</desc>
+  <rect width="960" height="720" fill="#f3f8fb"/>
+  <circle cx="840" cy="96" r="180" fill="#dff2f5"/>
+  <rect x="76" y="72" width="808" height="576" rx="28" fill="#fff" stroke="#cbdce4" stroke-width="3"/>
+  <rect x="76" y="72" width="808" height="70" rx="28" fill="#082b46"/>
+  <rect x="76" y="116" width="808" height="26" fill="#082b46"/>
+  <circle cx="116" cy="106" r="10" fill="#56c7b7"/>
+  <text x="140" y="114" fill="#fff" font-family="Arial, sans-serif" font-size="24" font-weight="700">CCG Assist AI</text>
+  <text x="116" y="192" fill="#446377" font-family="Arial, sans-serif" font-size="17">CRF FIELD SPECIFICATION</text>
+  <rect x="116" y="218" width="300" height="358" rx="18" fill="#f7fafc" stroke="#d8e4ea"/>
+  <text x="146" y="260" fill="#0a3652" font-family="Arial, sans-serif" font-size="22" font-weight="700">Field details</text>
+  <g fill="#dce8ed">
+    <rect x="146" y="288" width="240" height="30" rx="7"/>
+    <rect x="146" y="338" width="240" height="30" rx="7"/>
+    <rect x="146" y="388" width="240" height="30" rx="7"/>
+    <rect x="146" y="438" width="240" height="62" rx="7"/>
+  </g>
+  <rect x="146" y="522" width="150" height="34" rx="8" fill="#0f7f79"/>
+  <path d="M442 394h50" stroke="#7253a6" stroke-width="8" stroke-linecap="round"/>
+  <path d="m478 376 20 18-20 18" fill="none" stroke="#7253a6" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="518" y="218" width="326" height="358" rx="18" fill="#fcfaff" stroke="#d9caec"/>
+  <rect x="548" y="248" width="150" height="25" rx="12" fill="#e8def3"/>
+  <text x="548" y="318" fill="#34204a" font-family="Arial, sans-serif" font-size="24" font-weight="700">Generated guideline</text>
+  <g fill="#6d6175">
+    <circle cx="557" cy="356" r="5"/>
+    <rect x="575" y="349" width="224" height="12" rx="6"/>
+    <circle cx="557" cy="390" r="5"/>
+    <rect x="575" y="383" width="196" height="12" rx="6"/>
+    <circle cx="557" cy="424" r="5"/>
+    <rect x="575" y="417" width="234" height="12" rx="6"/>
+  </g>
+  <rect x="548" y="478" width="82" height="34" rx="8" fill="#5b3f8c"/>
+  <rect x="644" y="478" width="82" height="34" rx="8" fill="#ede6f6"/>
+  <rect x="740" y="478" width="74" height="34" rx="8" fill="#ede6f6"/>
+</svg>

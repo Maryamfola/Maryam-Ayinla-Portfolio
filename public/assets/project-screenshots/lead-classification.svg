@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" role="img" aria-labelledby="title desc">
+  <title id="title">Lead classification automation</title>
+  <desc id="desc">Tally submissions pass through Make classification rules before organised Airtable storage.</desc>
+  <rect width="960" height="720" fill="#f4eff9"/>
+  <path d="M224 356h160M576 356h160" stroke="#9a7ebd" stroke-width="8" stroke-linecap="round"/>
+  <path d="m364 337 24 19-24 19M716 337l24 19-24 19" fill="none" stroke="#9a7ebd" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="60" y="240" width="170" height="230" rx="26" fill="#fff" stroke="#d3c5e4" stroke-width="3"/>
+    <rect x="100" y="278" width="90" height="70" rx="14" fill="#e8def3"/>
+    <path d="M122 300h46M122 315h46M122 330h30" stroke="#5b3f8c" stroke-width="7" stroke-linecap="round"/>
+    <text x="145" y="400" fill="#34204a" font-size="28" font-weight="700">Tally</text>
+    <text x="145" y="430" fill="#6d6175" font-size="17">Capture</text>
+    <rect x="395" y="190" width="180" height="330" rx="28" fill="#5b3f8c"/>
+    <circle cx="485" cy="282" r="54" fill="#fff" opacity=".15"/>
+    <path d="M455 282h60M485 252v60" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+    <text x="485" y="382" fill="#fff" font-size="30" font-weight="700">Make</text>
+    <text x="485" y="416" fill="#e8def3" font-size="17">Validate · Classify</text>
+    <text x="485" y="450" fill="#e8def3" font-size="17">Warm · Cold · Unclassified</text>
+    <rect x="742" y="240" width="160" height="230" rx="26" fill="#fff" stroke="#d3c5e4" stroke-width="3"/>
+    <g fill="#7253a6"><rect x="784" y="282" width="76" height="18" rx="5"/><rect x="784" y="314" width="76" height="18" rx="5"/><rect x="784" y="346" width="76" height="18" rx="5"/></g>
+    <text x="822" y="410" fill="#34204a" font-size="28" font-weight="700">Airtable</text>
+    <text x="822" y="440" fill="#6d6175" font-size="17">Store</text>
+  </g>
+</svg>
