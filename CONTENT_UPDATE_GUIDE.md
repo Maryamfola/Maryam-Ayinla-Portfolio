@@ -32,7 +32,7 @@ Follow `ASSET_GUIDE.md`. Reusing the existing filenames avoids code changes.
 
 ## SEO and public URL
 
-Edit the title and social metadata in `index.html`. Once the final public URL is known, replace every occurrence of `https://your-portfolio-domain.example/` in:
+Edit the title and social metadata in `index.html`. If the public domain changes, replace `https://maryam-ayinla-portfolio.vercel.app/` in:
 
 - `index.html`
 - `public/robots.txt`

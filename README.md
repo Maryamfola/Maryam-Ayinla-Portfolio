@@ -70,4 +70,4 @@ This static site does not collect or store visitor information. Contact actions 
 
 ## Before deployment
 
-Replace `https://your-portfolio-domain.example/` in `index.html`, `public/robots.txt`, and `public/sitemap.xml` with the final public portfolio URL.
+The canonical, Open Graph, sitemap, and robots references use the production URL: `https://maryam-ayinla-portfolio.vercel.app/`.
